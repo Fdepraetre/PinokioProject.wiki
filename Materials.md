@@ -1,5 +1,5 @@
 to build pinokio you need :
-
+![lamp that look like pixar lamp](https://github.com/Fdepraetre/PinokioProject/blob/master/img/IMG_1989%20%5B320x200%5D.JPG?raw=true)
 * One lamp seynav architect
 * USB Webcam logitech C525
 * 5 Kg load
