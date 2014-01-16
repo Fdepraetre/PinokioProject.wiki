@@ -4,7 +4,7 @@
 
 * Remove plastic part to reduce friction
 
-![plastic part to remove](https://github.com/Fdepraetre/PinokioProject/blob/master/img/lamp_plastic_part.JPG?raw=true)
-![disassembled lamp](https://github.com/Fdepraetre/PinokioProject/blob/master/img/lamp_dissambled.JPG?raw=true)
+![plastic part to remove](https://raw.github.com/Fdepraetre/PinokioProject/master/img/lamp_plastic_part.JPG)
+![disassembled lamp](https://raw.github.com/Fdepraetre/PinokioProject/master/img/lamp_dissambled.JPG)
 * Remove bulb socket
-* Remove power cable from lamp head 
+* Remove power cable from lamp head. You can cut it we don't need it.
