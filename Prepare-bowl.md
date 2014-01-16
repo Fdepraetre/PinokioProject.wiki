@@ -4,7 +4,7 @@
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step2.JPG)
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step3.JPG)
 
-* drill 10mm hole in the center of the bowl (the size of the hole depend of the diameters of the stem at the base of the lamp after bending) 
+* drill 10mm hole in the center of the bowl (the size of the hole depend of the diameters of the stem at the base of the lamp after bending see prepare base part) 
 
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step4.JPG)
 
