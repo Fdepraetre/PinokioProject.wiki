@@ -1,5 +1,5 @@
 Welcome to the PinokioProject wiki!
 
-## [Walkthrough](Walkthrough)
+## [Walkthrough](wiki/Walkthrough)
 
-## [Implemantation](Implementation)
+## [Implemantation](wiki/Implementation)
