@@ -1,4 +1,4 @@
-* drill three 4mm hole in the bowl that match the hole in the load (help you with load)
+* drill three 4mm hole in the bowl that match the hole in the load (help you with load). Those will be used to screw the two part together. 
 
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step1.JPG)
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step2.JPG)
@@ -12,3 +12,5 @@
 you can put duct tape to prevent cable cut.
 
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step5.JPG)
+
+[next prepare the head](Prepare head)
