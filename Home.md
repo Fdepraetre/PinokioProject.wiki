@@ -3,4 +3,4 @@ Welcome to the PinokioProject wiki!
 
 
 # Computer Vision
-[Face Detection](Face Detection)
+[Face Detection](wiki/Face Detection)
