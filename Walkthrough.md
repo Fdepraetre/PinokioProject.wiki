@@ -1,6 +1,7 @@
 1. [Disassemble the lamp](Disassemble-the-Lamp)
 2. With a 3D printer, print the part. You have 11 parts to print(wiki/Print-the-part)
 3. Prepare the metalic part.
+   1. [base part](Prepare-base-part)
    1. [load](Prepare-load)
    2. [bowl](Prepare-bowl)
    3. [head](Prepare-head)
