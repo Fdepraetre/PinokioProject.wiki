@@ -1,5 +1,4 @@
 1. [Disassemble the lamp](Disassemble-the-Lamp)
-2. With a 3D printer, print the part. You have 11 parts to print(wiki/Print-the-part)
 3. Prepare the metalic part.
    1. [base part](Prepare-base-part)
    1. [load](Prepare-load)
@@ -10,6 +9,7 @@
    1. [head](Assemble-head)
    2. [body](Assemble-body)
    3. [base](Assemble-base)
+2. [Adjust and print parts](Print-part). You have 11 parts to print
 5. Lengthen wire for AX12 cable
 6. Wire actuators
 7. Use the file example.py to discover the project
