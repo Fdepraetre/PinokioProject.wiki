@@ -4,13 +4,15 @@
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step2.JPG)
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step3.JPG)
 
-* drill 10mm hole in the center of the bowl (the size of the hole depend of the diameters of the stem at the base of the lamp after bending see prepare base part) 
-
-![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step4.JPG)
-
 * cut a hole in the side of the bowl to pass cable
 you can put duct tape to prevent cable cut.
 
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step5.JPG)
 
 [next prepare the head](Prepare head)
+
+* drill 10mm hole in the center of the bowl (the size of the hole depend of the diameters of the stem at the base of the lamp after bending see prepare base part) to center the hole help you with the bowl part
+
+![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step4.JPG)
+
+* drill four 4mm hole that match with the hole of the bowl part.
