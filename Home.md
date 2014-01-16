@@ -1,6 +1,5 @@
 Welcome to the PinokioProject wiki!
 
+## [Walkthrough](Walkthrough)
 
-
-# Computer Vision
-[Face Detection](wiki/Face-Detection)
+## [Implemantation](Implementation)
