@@ -1,0 +1,7 @@
+Drill three 4mm hole in the load.
+
+![load](https://raw.github.com/Fdepraetre/PinokioProject/master/img/load_step0.JPG)
+![load](https://raw.github.com/Fdepraetre/PinokioProject/master/img/load_step1.JPG)
+![load](https://raw.github.com/Fdepraetre/PinokioProject/master/img/load_step2.JPG)
+
+[next prepare the bowl](wiki/Prepare-bowl)
