@@ -10,7 +10,7 @@
    1. [head](Assemble-head)
    2. [body](Assemble-body)
    3. [base](Assemble-base)
-5. Lengthen wire for AX12 cable
+5. [Lengthen wire for AX12 cable](lengthen wire)
 6. Wire actuators
 7. Use the file example.py to discover the project
     You need to use the USB2DYNAMIXEL to connect the actuators to your computer
