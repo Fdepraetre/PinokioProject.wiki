@@ -7,4 +7,6 @@
 
 * grind the edge of the square tube
 
-[next Assemble the head](Assemble head)
+[next Adjust and print parts](Adjust-and-Print-parts)
+
+[back to walkthrough](Walkthrough)
