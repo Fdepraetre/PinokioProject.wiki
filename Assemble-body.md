@@ -56,9 +56,9 @@
 
 ![middle joint step 6](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step6.JPG)
 
-* place a screw inside the moving_arm part. 
+* place 4x30mm a screw inside the moving_arm part. 
 * Put a nut. 
-* Put the screw inside the tube. 
+* Put the screw inside the tube hole. 
 * Put a nut. 
 * Tighten nuts
 
@@ -85,6 +85,11 @@
  
 ![middle joint step 3](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint1_mounted2.JPG)
 
+* place 4x30mm a screw inside the moving_arm part. 
+* Put a nut. 
+* Put the screw inside the tube hole. 
+* Put a nut. 
+* Tighten nuts
 [next assemble the base](Assemble-base)
 
 [back to walkthrough](Walkthrough)
