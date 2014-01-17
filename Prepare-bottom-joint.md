@@ -1,3 +1,5 @@
+* below, you see what we call the bottom joint
+
 ![bottom joint](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint1_step0.JPG)
 
 * cut the metal piece who hold the spring
