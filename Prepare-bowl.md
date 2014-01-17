@@ -15,6 +15,6 @@ you can put duct tape to prevent cable cut.
 
 * drill four 4mm hole that match with the hole of the bowl part. Help you with the bowl part. The actuator must be in the alignement of the hole cut previously
 
-[next prepare the head](Prepare head)
+[next assemble the head](Assemble-head)
 
 [back to walkthrough](Walkthrough)
