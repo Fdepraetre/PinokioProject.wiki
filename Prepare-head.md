@@ -1,5 +1,5 @@
 * With help of the part head_ax12_imprint drill four 2mm hole in the head
-* cut a hole the same size of the rudder of the AX12(24mm)
+* cut a hole the same size of the rudder of the AX12 (24mm)
   
 ![drill head](https://raw.github.com/Fdepraetre/PinokioProject/master/img/head_step1.JPG)
 
