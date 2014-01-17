@@ -90,6 +90,7 @@
 * Put the screw inside the tube hole. 
 * Put a nut. 
 * Tighten nuts
+
 [next assemble the base](Assemble-base)
 
 [back to walkthrough](Walkthrough)
