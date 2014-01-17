@@ -1,4 +1,4 @@
-* drill three 4mm hole in the bowl that match the hole in the load (help you with load). Those will be used to screw the two part together. 
+* drill three 4mm holes in the rim of the bowl, that match the holes in the load (help you with load). Those holes will be used to screw the two part together. 
 
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step1.JPG)
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step2.JPG)
@@ -15,6 +15,6 @@ you can put duct tape to prevent cable cut.
 
 * drill four 4mm hole that match with the hole of the bowl part. Help you with the bowl part. The actuator must be in the alignement of the hole cut previously
 
-[next assemble the head](Assemble-head)
+[next prepare the head](Prepare-head)
 
 [back to walkthrough](Walkthrough)
