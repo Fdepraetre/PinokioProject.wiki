@@ -9,7 +9,7 @@ you can put duct tape to prevent cable cut.
 
 ![cut bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step5.JPG)
 
-* drill 10mm hole in the center of the bowl (the size of the hole depend of the diameters of the stem at the base of the lamp after bending see prepare bottom joint) to center the hole help you with the bowl part
+* drill a 12mm hole in the center of the bowl (the size of the hole depend of the diameters of the stem at the base of the lamp after bending see prepare bottom joint) to center the hole help you with the bowl part
 
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step4.JPG)
 
