@@ -10,6 +10,6 @@
 
 ![bend bottom joint](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint1_step2.JPG)
 
-[next prepare load](Prepare-load)
+[next adjust and print parts](Adjust and Print parts)
 
 [back to walkthrough](Walkthrough)
