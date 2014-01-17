@@ -56,7 +56,11 @@
 
 ![middle joint step 6](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step6.JPG)
 
-* place a screw inside the moving_arm part. Put a nut. Put the screw inside the tube. Put a nut. Tighten the nut
+* place a screw inside the moving_arm part. 
+* Put a nut. 
+* Put the screw inside the tube. 
+* Put a nut. 
+* Tighten nuts
 
 ![middle joint step 7](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step7.JPG)
 
@@ -64,10 +68,21 @@
 
 ## 3. Bottom Joint
 
+* put nuts in the hexagonal hole of the joint1-ax12imprint part
+
 ![bottom joint step 1](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint1_step3.JPG)
+
+* screw the moving_arm part to the mx-28 actuator rudder
+
+![actuator with arm](https://raw.github.com/Fdepraetre/PinokioProject/master/img/actuator_arm.JPG)
+
+* screw the mx28 actuator to the plastic part
 
 ![middle joint step 2](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint1_mounted3.JPG)
 
+* place tube inside the bottom joint metalic part
+* screw the plastic part to the bottom joint with one 4x20mm screw and one 4x30mm screw. the 4x20mm screw goes on the top hole.
+ 
 ![middle joint step 3](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint1_mounted2.JPG)
 
 [next assemble the base](Assemble-base)
