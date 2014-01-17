@@ -8,3 +8,5 @@
 ![cut head](https://raw.github.com/Fdepraetre/PinokioProject/master/img/head_step2.JPG)
 
 [next prepare square tube](Prepare-square-tube)
+
+[back to walkthrough](Walkthrough)
