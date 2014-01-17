@@ -1,10 +1,10 @@
 1. [Disassemble the lamp](Disassemble-the-Lamp)
-2. Prepare the metalic part.
+2. [Adjust and print parts](Adjust-and-Print-parts). You have 11 parts to print
+3. Prepare the metalic part.
    1. [bottom joint](Prepare-bottom-joint)
    2. [load](Prepare-load)
    3. [head](Prepare-head)
    4. [square tube](Prepare-square-tube)
-3. [Adjust and print parts](Adjust-and-Print-parts). You have 11 parts to print
 4. [Prepare bowl](Prepare-bowl)
 5. Assemble the lamp
    1. [head](Assemble-head)
