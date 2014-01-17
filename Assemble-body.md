@@ -38,3 +38,5 @@
 ![middle joint step 3](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint1_mounted2.JPG)
 
 [next assemble the base](Assemble-base)
+
+[back to walkthrough](Walkthrough)
