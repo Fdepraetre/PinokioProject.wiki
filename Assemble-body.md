@@ -19,9 +19,11 @@
 
 ![top joint step 4](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step4.JPG)
 
-* the screw the part with actuator to the joint.
+* screw the part with actuator to the joint.
 
 ![top joint step 5](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step5.JPG)
+
+* screw the head on the actuator
 
 ![top joint step 6](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step6.JPG)
 
