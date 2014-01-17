@@ -7,6 +7,6 @@
 
 * grind the edge of the bottom tube of the bottom part of the arm, grind the bottom side next to middle joint
 
-[next Assemble the lamp](Assemble-lamp)
+[next assemble the lamp](Assemble-lamp)
 
 [back to walkthrough](Walkthrough)
