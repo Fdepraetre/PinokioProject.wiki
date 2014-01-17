@@ -7,10 +7,9 @@
 
 1. [head](Assemble-head)
 2. [body](Assemble-body)
-
-    1.[top joint](Assemble-body#1-Top-Joint)
-    2.[middle joint](Assemble-body#1-Top-Joint)
-    3.[bottom joint](Assemble-body#1-Top-Joint)
+    1. [top joint](Assemble-body#1-top-joint)
+    2. [middle joint](Assemble-body#2-middle-joint)
+    3. [bottom joint](Assemble-body#3-bottom-joint)
 3. [base](Assemble-base)
 
 [next assemble the head](Assemble-head)
