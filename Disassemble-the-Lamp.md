@@ -9,6 +9,6 @@
 * Remove bulb socket
 * Remove power cable from lamp head. You can cut it, it won't be needed.
 
-[next adjust and print parts](Adjust-and-Print-parts)
+[next prepare the bottom joint](Prepare-bottom-joint)
 
 [back to walkthrough](Walkthrough)
