@@ -1,7 +1,5 @@
 Welcome to the PinokioProject wiki!
 
-***
-
 ### [Shopping list](wiki/Materials)
 
 ### [Walkthrough](wiki/Walkthrough)
