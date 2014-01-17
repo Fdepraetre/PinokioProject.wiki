@@ -7,6 +7,8 @@
 
 ![top joint step 4](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step4.JPG)
 
+![actuator with arm](https://raw.github.com/Fdepraetre/PinokioProject/master/img/actuator_arm.JPG)
+
 ![top joint step 5](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step5.JPG)
 
 ![top joint step 6](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step6.JPG)
