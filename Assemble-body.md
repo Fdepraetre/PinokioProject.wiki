@@ -1,13 +1,13 @@
 ## 1. Top Joint
 * replace all original screw with 4*30mm screw
-* on the screw where there is no tube put a nut and the screw the nut to the head of the screw
+* on the screw where there is no tube put a nut. Screw the nut to the head of the screw
 * place the metalic part on the screw
 * place the tube on the screw
 * put the joint3_circle part on the screw where there is no tube
 
 ![top joint step 1](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step1.JPG)
 
-* place the metalic part
+* place the other metalic part
 
 ![top joint step 2](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step2.JPG)
 
@@ -29,19 +29,34 @@
 
 ## 2. Middle Joint
 
+* place one 4x20 and one 4x30 screw on the trapez metalic part. The 4x20 screw goes on the little side of the trapeze.
+* place the tube on the screw, the tube you have drilled goes, on the same side as the little side of the trapeze
+
 ![middle joint step 1](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step1.JPG)
+
+* place the other trapeze metalic part on the screw
 
 ![middle joint step 2](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step2.JPG)
 
+* put nut in the hexagon hole of the joint2_ax12_imprint part. Heat them with a lighter if needed.
+
 ![middle joint step 3](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step3.JPG)
 
-![middle joint step 4](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step4.JPG)
+* screw the moving_arm part to the actuator rudder
 
 ![actuator with arm](https://raw.github.com/Fdepraetre/PinokioProject/master/img/actuator_arm.JPG)
 
+* screw the actuator to the plastic part
+
+![middle joint step 4](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step4.JPG)
+
 ![middle joint step 5](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step5.JPG)
 
+* screw the plastic part to the middle joint
+
 ![middle joint step 6](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step6.JPG)
+
+* place a screw inside the moving_arm part. Put a nut. Put the screw inside the tube. Put a nut. Tighten the nut
 
 ![middle joint step 7](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step7.JPG)
 
