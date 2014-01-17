@@ -1,4 +1,4 @@
-* put the head_ax12_imprint part inside the head, the hole of the part must match the ones you have drilled
+* put the head_ax12_imprint part inside the head, the hole on the part must match the ones you have drilled
 * place the actuator on the part
 * screw the actuator with 2x20mm screw
 
@@ -8,6 +8,6 @@
 
 ![head step 2](https://raw.github.com/Fdepraetre/PinokioProject/master/img/head_step5.JPG)
 
-[next assemble body](Assemble-body)
+[next assemble the body](Assemble-body)
 
 [back to walkthrough](Walkthrough)
