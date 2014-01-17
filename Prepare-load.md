@@ -5,3 +5,5 @@ Drill three 4mm hole near the edge of the load.
 ![load](https://raw.github.com/Fdepraetre/PinokioProject/master/img/load_step2.JPG)
 
 [next prepare the bowl](Prepare-bowl)
+
+[back to walkthrough](Walkthrough)
