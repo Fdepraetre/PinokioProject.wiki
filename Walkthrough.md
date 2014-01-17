@@ -1,6 +1,6 @@
 1. [Disassemble the lamp](Disassemble-the-Lamp)
 2. Prepare the metalic part.
-   1. [bottom joint](Prepare-base-part)
+   1. [bottom joint](Prepare-bottom-joint)
    2. [load](Prepare-load)
    3. [head](Prepare-head)
    4. [square tube](Prepare-square-tube)
