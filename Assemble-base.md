@@ -18,4 +18,7 @@
 * screw the ax12tobase part to the actuator rudder
 
 ![base step 6](https://raw.github.com/Fdepraetre/PinokioProject/master/img/base_step6.JPG)
+
+* screw the bowl_ax12_support part to the bowl part, with 4x40mm screw.
+
 ![base step 7](https://raw.github.com/Fdepraetre/PinokioProject/master/img/base_step7.JPG)
