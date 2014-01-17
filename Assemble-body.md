@@ -1,4 +1,6 @@
 ## 1. Top Joint
+* put the joint3_circle part on the screw where there are no tube
+
 ![top joint step 1](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step1.JPG)
 
 ![top joint step 2](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step2.JPG)
