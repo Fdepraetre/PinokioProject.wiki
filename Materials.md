@@ -1,6 +1,6 @@
 to build pinokio you need :
 
-* One lamp seynav architect
+* [One lamp seynav architect](http://www.leroymerlin.fr/v3/p/produits/lampe-de-bureau-a-poser-noir-archi-e15963)
 
 ![lamp that look like pixar lamp](https://github.com/Fdepraetre/PinokioProject/blob/master/img/lamp_box.JPG?raw=true)
 * USB Webcam logitech C525
@@ -14,14 +14,17 @@ to build pinokio you need :
 * USB to dynamic cells
 
 ![usb to dynamic cell](https://github.com/Fdepraetre/PinokioProject/blob/master/img/USB_2_DynamicCell.JPG?raw=true)
-* 6 actuators AX-12 dynamic cells
+
+* 4 actuators AX-12 dynamixel
 
 ![AX12](https://github.com/Fdepraetre/PinokioProject/blob/master/img/AX12+USB_2_DynamicCell.JPG?raw=true)
 
-* Stabilized alimentation
-* Wire
+* 1 actuator MX-28 dynamixel 
+* Stabilized alimentation, set on 11V
+* black, red and yellow wire
 * Heat-Shrink tube
-* RGB LED
-* skate board wheel
-* bolt 2x10mm, 2x30mm, 4x40mm
-* nut
+* 16 [RGB LED](http://www.ebay.com/itm/20-pcs-5mm-4pin-Tri-Color-Diffused-RGB-Common-Anode-Red-Green-Blue-LED-/360665954304?pt=US_Car_Lighting&hash=item53f95db800)
+* 3 [Transistors darlington](http://fr.farnell.com/stmicroelectronics/bd679/transistor-darlington-boitier-to/dp/9946454) (One per color)
+* Arduino board
+* rolling 6201RS or other rolling with 12mm inside diameter 
+* bolt&nut, 2x10mm, 2x30mm, 4x30, 4x40mm
