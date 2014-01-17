@@ -1,9 +1,9 @@
 Welcome to the PinokioProject wiki!
 
-## [Shopping list](wiki/Materials)
+### [Shopping list](wiki/Materials)
 
-## [Walkthrough](wiki/Walkthrough)
+### [Walkthrough](wiki/Walkthrough)
 
-## [Implemantation](wiki/Implementation)
+### [Implemantation](wiki/Implementation)
 
-## [Lesson learned](wiki/Lesson-learned)
+### [Lesson learned](wiki/Lesson-learned)
