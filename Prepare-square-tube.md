@@ -7,6 +7,6 @@
 
 * grind the edge of the bottom tube of the bottom part of the arm, grind the bottom side next to middle joint
 
-[next Adjust and print parts](Adjust-and-Print-parts)
+[next Assemble the head](Assemble-head)
 
 [back to walkthrough](Walkthrough)
