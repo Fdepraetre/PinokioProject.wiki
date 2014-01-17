@@ -1,13 +1,25 @@
 ## 1. Top Joint
-* put the joint3_circle part on the screw where there are no tube
+* replace all original screw with 4*30mm screw
+* on the screw where there is no tube put a nut and the screw the nut to the head of the screw
+* place the metalic part on the screw
+* place the tube on the screw
+* put the joint3_circle part on the screw where there is no tube
 
 ![top joint step 1](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step1.JPG)
 
+* place the metalic part
+
 ![top joint step 2](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step2.JPG)
+
+* place nuts in hexagonal holes. Heat them with a lighter if they don't fit correctly
 
 ![top joint step 3](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step3.JPG)
 
+* screw the actuator to the joint3_ax12_imprint part 
+
 ![top joint step 4](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step4.JPG)
+
+* the screw the part with actuator to the joint.
 
 ![top joint step 5](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step5.JPG)
 
