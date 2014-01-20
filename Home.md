@@ -4,6 +4,6 @@ Welcome to the PinokioProject wiki!
 
 ### [Walkthrough](wiki/Walkthrough)
 
-### [Implemantation](wiki/Implementation)
+### [Implementation](wiki/Implementation)
 
 ### [Lesson learned](wiki/Lesson-learned)
