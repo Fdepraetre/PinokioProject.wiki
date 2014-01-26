@@ -1,8 +1,8 @@
 Welcome to the PinokioProject wiki!
 
-The goal of this poject is to remake [the pinikio project](http://adambendrordesign.wordpress.com/category/mddn-251/).
+The goal of this poject is to remake [the pinikio project](http://adambendrordesign.wordpress.com/category/mddn-251/). This project combined a desk lamp, a robot, and computer algorithms. A camera is added to the lamp to give it the ability to be aware of its environment. Actuators allow the lamp to move by itself and to express different behaviors.
 
- The implementation was made with python.
+The project took place at ENSEIRB-MATMECA during the month of January 2014. We had 3 weeks to build the robotic lamp and implement basic behavior. A 3D printer has been used to print parts to fix the actuator on the lamp. The implementation was realized in python.
 
 ### [Shopping list](wiki/Materials)
 
