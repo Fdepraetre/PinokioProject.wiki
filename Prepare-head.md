@@ -7,6 +7,8 @@
 
 ![cut head](https://raw.github.com/Fdepraetre/PinokioProject/master/img/head_step2.JPG)
 
+`with the last version of the top joint the head. It would be preferable to intervert the function of the two hole. It will give a wider angle to the head espacialy to look up`
+
 [next prepare square tube](Prepare-square-tube)
 
 [back to walkthrough](Walkthrough)
