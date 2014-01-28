@@ -16,3 +16,6 @@ The command line interface allow to read, move the actuator position and speed.
 
 ## Graphical Interface
 The graphical user interface allow to control actuators position and led colors. It is possible to save different positions and then play a sequence.
+
+
+[back to implementation](Implementation)
