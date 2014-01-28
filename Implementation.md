@@ -5,6 +5,6 @@ We have implemented some control and behaviour parts. You can find the descripti
 * [Trajectory generation](Trajectory generation)
 * [User interface](User interface)
 * [Face tracking](Face tracking)
-
+* [Behavior](Behavior)
 
 [back to home](Home)
