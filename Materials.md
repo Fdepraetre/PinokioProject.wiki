@@ -26,3 +26,6 @@
 * Arduino board
 * bearings 6201RS or other bearings with 12mm inside diameter 
 * bolt&nut, 2x10mm, 2x30mm, 4x30, 4x40mm
+
+
+[back to home](Home)
