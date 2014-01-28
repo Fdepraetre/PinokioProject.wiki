@@ -16,3 +16,7 @@ To put the head in the center of the camera field of view, the method is basic. 
 Horizontal Angle =  Horizontal Aperture * Distance / Width
 
 The same method can be used for the vertical Angle. Then to center the face, the top and head actuator have to been moved from the two previous computed angle.
+
+
+
+[back to implementation](Implementation)
