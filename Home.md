@@ -4,7 +4,7 @@ The goal of this poject is to remake [the pinikio project](http://adambendrordes
 
 The project took place at ENSEIRB-MATMECA during the month of January 2014. We had 3 weeks to build the robotic lamp and implement basic behavior. A [3D printer](http://store.makerbot.com/replicator2x) has been used to print parts to fix the actuator on the lamp. The implementation was realized in python.
 
-[Youtube video about face detection]{http://www.youtube.com/watch?v=PVnItA6EnOA&feature=youtu.be}
+[Youtube video about face detection](http://www.youtube.com/watch?v=PVnItA6EnOA&feature=youtu.be)
 
 ### [Shopping list](wiki/Materials)
 
