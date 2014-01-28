@@ -6,9 +6,9 @@ A webcam is added to the lamp to give it the ability to see its environment. Act
 
 The project took place at ENSEIRB-MATMECA engineering school during the month of January 2014. We had 3 weeks to build and document the robotic lamp, and implement basic behavior. Researcher from INRIA ask us to build and document the lamp, beacause they want to use it to perform turing test. Their goal is to control the lamp either by a program or a human and see if someone which can only this the lamp, can find who control it.
 
-A [3D printer](http://store.makerbot.com/replicator2x) has been used to print parts wich hold the actuator on the lamp. The implementation was realized in python.
+A [3D printer](http://store.makerbot.com/replicator2x) has been used to print parts wich hold the actuator on the lamp. The implementation was realized in python to make it cross platform and easily comprehensible.
 
-[Youtube video about face detection](http://www.youtube.com/watch?v=PVnItA6EnOA&feature=youtu.be)
+You can find a  short [Youtube video about face detection](http://www.youtube.com/watch?v=PVnItA6EnOA&feature=youtu.be). When the LED are green it's mean the lamp detect a face.
 
 ### [Shopping list](wiki/Materials)
 
