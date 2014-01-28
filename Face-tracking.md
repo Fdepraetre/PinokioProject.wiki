@@ -10,7 +10,7 @@ First the camera aperture have to be compute. To do so, the top actuator, head a
 
 With this method for the logitech C525, about 50 degree have been obtain for the horizontal aperture and 30 degree for the vertical aperture. 
 
-### Center the head
+### Centering the head
 To put the head in the center of the camera field of view, the method is basic. The face detection return a circle. From the circle center the horizontal and vertical distances to the center of the image can be compute. Then the angle between the center of the face and the center of the field of wiew have to be compute. To do so, a simple cross-multiplication is used. For instance to compute the horizontal angle knowing the distance between the face and the image center, we know that the width of the image correspond to the horizontal aperture.
 
 Horizontal Angle =  Horizontal Aperture * Distance / Width
