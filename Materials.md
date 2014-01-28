@@ -20,6 +20,7 @@
 * bearings 6201RS or other bearings with 12mm inside diameter 
 * bolt&nut, 2x10mm, 2x30mm, 4x30, 4x40mm
 * USB Webcam logitech C525
+* hot glue
 * Stabilized alimentation, set on 11V
 * black, red, yellow, orange, blue, green wire
 * Heat-Shrink tube
