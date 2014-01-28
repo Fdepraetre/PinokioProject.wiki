@@ -12,6 +12,8 @@ A [3D printer](http://store.makerbot.com/replicator2x) has been used to print pa
 
 ### [Shopping list](wiki/Materials)
 
+### [Tools list](wiki/Tools)
+
 ### [Walkthrough](wiki/Walkthrough)
 
 ### [Implementation](wiki/Implementation)
