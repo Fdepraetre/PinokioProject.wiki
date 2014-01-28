@@ -1,8 +1,12 @@
 Welcome to the PinokioProject wiki!
 
-The goal of this poject is to remake [the pinikio project](http://adambendrordesign.wordpress.com/category/mddn-251/). This project combined a desk lamp, a robot, and computer algorithms. A camera is added to the lamp to give it the ability to be aware of its environment. Actuators allow the lamp to move by itself and to express different behaviors.
+This project is about making the pixar lamp real. We took our inspiration from [the pinikio project](http://adambendrordesign.wordpress.com/category/mddn-251/). We choose do document our realisation and  open code and parts we create, so that be easy for somone else to do the lamp. 
 
-The project took place at ENSEIRB-MATMECA during the month of January 2014. We had 3 weeks to build the robotic lamp and implement basic behavior. A [3D printer](http://store.makerbot.com/replicator2x) has been used to print parts to fix the actuator on the lamp. The implementation was realized in python.
+A webcam is added to the lamp to give it the ability to see its environment. Actuators allow the lamp to move by itself and to express different behaviors, we also replace the lamp bulb with RGB LED, in order to make the lamp more expressive, and give a visual feedback of the lamp users.
+
+The project took place at ENSEIRB-MATMECA engineering school during the month of January 2014. We had 3 weeks to build and document the robotic lamp, and implement basic behavior. Researcher from INRIA ask us to build and document the lamp, beacause they want to use it to perform turing test. Their goal is to control the lamp either by a program or a human and see if someone which can only this the lamp, can find who control it.
+
+A [3D printer](http://store.makerbot.com/replicator2x) has been used to print parts wich hold the actuator on the lamp. The implementation was realized in python.
 
 [Youtube video about face detection](http://www.youtube.com/watch?v=PVnItA6EnOA&feature=youtu.be)
 
