@@ -23,6 +23,6 @@
 
 ![base step 7](https://raw.github.com/Fdepraetre/PinokioProject/master/img/base_step7.JPG)
 
-[next lengthen](Lengthen-wire)
+[next lengthen wire](Lengthen-wire)
 
 [back to walkthrough](Walkthrough)
