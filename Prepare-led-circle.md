@@ -29,3 +29,7 @@
 * fix the webcam to the led circle with hot glue
 
 ![led](https://raw.github.com/Fdepraetre/PinokioProject/master/img/led_step9.JPG)
+
+[next assemble the lamp](Assemble-lamp)
+
+[back to walkthrough](Walkthrough)
