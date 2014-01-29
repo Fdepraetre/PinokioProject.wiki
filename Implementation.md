@@ -10,6 +10,7 @@ In this section, we focus on different implementation topic. For example, here y
 
 ### Utils
 * [User interface](User interface)
+* [Settings](Settings)
 
 ### Behavior
 * [Behavior](Behavior)
