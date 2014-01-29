@@ -2,7 +2,7 @@
   * Adjust the bowl part to match the outside diameter of your lamp stem 
   * Adjust the bowl part to match the outside diameter of the rolling.
   * Adjust the ax12tobase part to match the inside diamerer of your lamp stem
-  * Verify that the joint part match your lamp joint
+  * Verify that the joint part match your lamp joint (bottom, middle, top)
 2. Print
   * Use a 3D printer to print the parts in the parts folder of the git repository. 
   * You need to print moving_arm twice.
@@ -10,6 +10,58 @@
   * you should drill the holes, so that be easier to put screw in them.
   * you can drill a little the 2mm holes with a 3mm drill, so that the screw head will be hide in the part.
   * Heat the ax12tobase part with a ligther and insert it in the lamp stem, use force if needed. The part must take the form of the lamp stem.
+
+###picture of the parts
+* bowl
+
+![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_bowl_v1.bmp)
+
+
+* bowl ax12 support
+
+![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_bowl_ax12_support.bmp)
+
+
+* stem to connect ax12 of bowl to the bottom
+
+![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_ax12tobase.bmp)
+
+
+* part to bloc the bottom joint
+
+![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_bloc.bmp)
+
+
+* bottom joint
+
+![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_bottom_mx28_v1.bmp)
+
+
+* middle joint
+
+![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_middle_v1.bmp)
+
+
+* top joint
+
+![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_top_v4.bmp)
+
+
+* part that go inside the head to fix the actuator
+
+![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_head_inside.bmp)
+
+
+* link the actuator inside the head and the one on the top joint
+
+![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_neck_v2.1.bmp)
+
+
+* led circle and camera mounting
+
+![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_led_circle.bmp)
+
+
 
 [next prepare load](Prepare-load)
 
