@@ -6,6 +6,7 @@
    2. [Prepare bowl](Prepare-bowl)
    3. [head](Prepare-head)
    4. [square tube](Prepare-square-tube)
+   5. [led circle](Prepare-led-circle)
 5. [Assemble the lamp](Assemble-lamp)
    1. [head](Assemble-head)
    2. [body](Assemble-body)
