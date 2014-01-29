@@ -21,7 +21,14 @@ The command line interface allow to read, move the actuator position and speed.
     * `read` read and display all current actuator positions
 
 ## Graphical Interface
-The graphical user interface allow to control actuators position and led colors. It is possible to save different positions and then play a sequence.
+The graphical user interface allow to control actuators position and led colors.
 
+![gui](https://raw.github.com/Fdepraetre/PinokioProject/master/img/gui.jpg)
+
+* "go to" button set the lamp to the position define by the cursor
+* "save to list" add the cursor value on the list
+* "delete from list" delete the selected item on the list
+* "play" play the move sequence define by the list
+* "stop" stop the lamp move sequence
 
 [back to implementation](Implementation)
