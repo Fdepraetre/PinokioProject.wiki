@@ -22,3 +22,7 @@
 * screw the bowl_ax12_support part to the bowl part, with 4x40mm screw.
 
 ![base step 7](https://raw.github.com/Fdepraetre/PinokioProject/master/img/base_step7.JPG)
+
+[next lengthen](Lengthen-wire)
+
+[back to walkthrough](Walkthrough)
