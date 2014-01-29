@@ -4,8 +4,13 @@ There are three setting files. These files store information concerning the ardu
 
 * Arduino settings
 
-In this file the port and the baudrate to communicate with arduino is specify. 
 `{baudrate: 9600 , port: /dev/ttyACM0}` 
 
+In this file the port and the baudrate to communicate with arduino is specify. 
+
+
 * Motor settings
+
 `{baudRate: 1000000 , port: /dev/ttyUSB0, motorConfig: [[7,0,180,"bowl"],[4,160,245,"mid"],[6,105,155,"bottom"],[5,75,190,"top"],[16,125,175,"head"]]}`
+
+Here the baudrate and the port are also stored. In addition to that, there are one tupple for each actuator. This tupple is composed of the actuator id, the minimun angle, the maximun angle and the actuator name. 
