@@ -1,0 +1,1 @@
+A class settings has been implemented. It is based on yaml which is a data serialization standard format for all programming languages. It allow to do simple configuration file and to load it throughts PyYaml.
