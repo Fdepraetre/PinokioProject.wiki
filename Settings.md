@@ -1,4 +1,4 @@
-A class settings has been implemented. It is based on yaml which is a standard data serialization format for all programming languages. It allow to do simple configuration file and to load it throughts PyYaml. 
+A class settings has been implemented. It is based on yaml which is a standard data serialization format for all programming languages. It allow to do simple configuration file and to load it throughts PyYaml. The file is composed of pair `<key>:<value>`. When the file is loaded, a dictionary is created.
 
 There are three setting files. These files store information concerning the arduino board and the actuators.
 
