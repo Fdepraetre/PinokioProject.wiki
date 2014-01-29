@@ -10,7 +10,7 @@ The project took place at ENSEIRB-MATMECA engineering school during the month of
 
 A [3D printer](http://store.makerbot.com/replicator2x) has been used to print parts wich hold the actuator on the lamp. The implementation was realized in python to make it cross platform and easily comprehensible.
 
-You can find a  short [Youtube video about face detection](http://www.youtube.com/watch?v=PVnItA6EnOA&feature=youtu.be). When the LED are green it's mean the lamp detect a face.
+You can find a  short [Youtube video about face detection](http://www.youtube.com/watch?v=g_ZOmscoo0c&feature=youtu.be). When the LED are green it's mean the lamp detect a face.
 
 ### [Shopping list](wiki/Materials)
 
