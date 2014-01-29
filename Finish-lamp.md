@@ -3,3 +3,5 @@
 * assemble the lamp body with the base.
 * connect led wire to the board
 * connect the board to the arduino
+
+[back to walkthrough](Walkthrough)
