@@ -27,7 +27,7 @@
 ![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_ax12tobase.bmp)
 
 
-* part to bloc the bottom joint
+* part to bloc the bottom joint. Place it between the two square tube
 
 ![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_bloc.bmp)
 
