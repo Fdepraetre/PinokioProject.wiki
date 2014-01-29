@@ -13,7 +13,8 @@
    3. [base](Assemble-base)
 6. [Lengthen wire for AX12 cable](lengthen wire)
 7. Wire actuators
-8. finish the lamp
+8. [Prepare the board](Prepare-board)
+8. [finish the lamp](Finish-lamp)
 9. Use the file example.py to discover the project
     You need to use the USB2DYNAMIXEL to connect the actuators to your computer
 
