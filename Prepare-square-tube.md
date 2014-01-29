@@ -9,6 +9,6 @@
 * for each tube drill a 4mm hole at 5mm of the end of the tube, to replace the one you just cutting. **Beware that the hole is on the same side as the other hole.**
 * grind the edge of the bottom tube of the bottom part of the arm, grind the bottom side next to middle joint
 
-[next assemble the lamp](Assemble-lamp)
+[next prepare led circle](Prepare-led-circle)
 
 [back to walkthrough](Walkthrough)
