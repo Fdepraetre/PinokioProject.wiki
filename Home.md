@@ -1,5 +1,7 @@
 Welcome to the PinokioProject wiki!
 
+![pinokio](https://raw.github.com/Fdepraetre/PinokioProject/master/img/pinokio.JPG)
+
 This project is about making the pixar lamp real. We took our inspiration from [the pinikio project](http://adambendrordesign.wordpress.com/category/mddn-251/). We choose do document our realisation and  open code and parts we create, so that be easy for somone else to do the lamp. 
 
 A webcam is added to the lamp to give it the ability to see its environment. Actuators allow the lamp to move by itself and to express different behaviors, we also replace the lamp bulb with RGB LED, in order to make the lamp more expressive, and give a visual feedback of the lamp users.
