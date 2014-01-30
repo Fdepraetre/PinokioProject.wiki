@@ -1,6 +1,3 @@
-###Parts
-
-
 ###User Interface
 * add the posibility to save the list in an xml file, and load the xml file to the list of move
 * add a button to save the current position in the list
