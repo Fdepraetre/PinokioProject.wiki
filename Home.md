@@ -22,4 +22,6 @@ You can find a  short [Youtube video about face detection](http://www.youtube.co
 
 ### [Lesson learned](wiki/Lesson-learned)
 
-### [about us](wiki/About-us)
+### [Improvement](wiki/Improvement)
+
+### [About us](wiki/About-us)
