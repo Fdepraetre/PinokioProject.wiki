@@ -4,13 +4,13 @@ Welcome to the PinokioProject wiki!
 
 This project is about making the pixar lamp real. We took our inspiration from [the pinikio project](http://adambendrordesign.wordpress.com/category/mddn-251/). We choose do document our realisation and  open code and parts we create, so that be easy for somone else to do the lamp. 
 
-A webcam is added to the lamp to give it the ability to see its environment. Actuators allow the lamp to move by itself and to express different behaviors, we also replace the lamp bulb with RGB LED, in order to make the lamp more expressive, and give a visual feedback of the lamp users.
+A webcam is added to the lamp to give it the ability to see its environment. Actuators allow the lamp to move by itself and to express different behaviors, we also replace the lamp bulb with RGB LED, in order to make the lamp more expressive, and give a visual feedback of the lamp to users.
 
 The project took place at ENSEIRB-MATMECA engineering school during the month of January 2014. We had 3 weeks to build and document the robotic lamp, and implement basic behavior. Researcher from INRIA ask us to build and document the lamp, beacause they want to use it to perform turing test. Their goal is to control the lamp either by a program or a human and see if someone which can only this the lamp, can find who control it.
 
 A [3D printer](http://store.makerbot.com/replicator2x) has been used to print parts wich hold the actuator on the lamp. The implementation was realized in python to make it cross platform and easily comprehensible.
 
-You can find a  short [Youtube video about face detection](http://www.youtube.com/watch?v=g_ZOmscoo0c&feature=youtu.be). When the LED are green it's mean the lamp detect a face.
+You can find a  short [Youtube video about face detection](http://www.youtube.com/watch?v=g_ZOmscoo0c&feature=youtu.be).
 
 ### [Shopping list](wiki/Materials)
 
@@ -21,3 +21,5 @@ You can find a  short [Youtube video about face detection](http://www.youtube.co
 ### [Implementation](wiki/Implementation)
 
 ### [Lesson learned](wiki/Lesson-learned)
+
+### [about us](wiki/About-us)
