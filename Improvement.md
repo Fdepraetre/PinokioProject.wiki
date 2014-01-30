@@ -7,3 +7,5 @@
 * calculate the kinematics and inverse kinematics of the robot
 * calculate a correct PID for each actuator
 * Change the trajectory generation method 
+
+[back to home](Home)
