@@ -46,21 +46,21 @@
 
 ![actuator with arm](https://raw.github.com/Fdepraetre/PinokioProject/master/img/actuator_arm.JPG)
 
-* screw the actuator to the plastic part
+* Screw the actuator to the plastic part.
 
 ![middle joint step 4](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step4.JPG)
 
 ![middle joint step 5](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step5.JPG)
 
-* screw the plastic part to the middle joint
+* Screw the plastic part to the middle joint.
 
 ![middle joint step 6](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step6.JPG)
 
-* place 4x30mm a screw inside the moving_arm part. 
-* Put a nut. 
+* Place a 4 x 30 mm screw inside the _moving_arm_ part.
+* Put a nut.
 * Put the screw inside the tube hole. 
 * Put a nut. 
-* Tighten nuts
+* Tighten nuts.
 
 ![middle joint step 7](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step7.JPG)
 
@@ -68,28 +68,28 @@
 
 ## 3. Bottom Joint
 
-* put nuts in the hexagonal hole of the joint1-ax12imprint part
+* Put nuts in the hexagonal hole of the _joint1-AX12imprint_ part.
 
 ![bottom joint step 1](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint1_step3.JPG)
 
-* screw the moving_arm part to the mx-28 actuator rudder
+* Screw the moving_arm part to the MX28 actuator rudder.
 
 ![actuator with arm](https://raw.github.com/Fdepraetre/PinokioProject/master/img/actuator_arm.JPG)
 
-* screw the mx28 actuator to the plastic part
+* Screw the MX28 actuator to the plastic part.
 
 ![middle joint step 2](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint1_mounted3.JPG)
 
-* place tube inside the bottom joint metalic part
-* screw the plastic part to the bottom joint with one 4x20mm screw and one 4x30mm screw. the 4x20mm screw goes on the top hole.
+* Place tube inside the bottom joint metalic part0
+* Screw the plastic part to the bottom joint with one 4 x 20 mm screw and one 4 x 30 mm screw. the 4 x 20 mm screw goes on the top hole.
  
 ![middle joint step 3](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint1_mounted2.JPG)
 
-* place 4x30mm a screw inside the moving_arm part. 
-* Put a nut. 
+* Place 4 x 30 mm a screw inside the _moving_arm_ part.
+* Put a nut.
 * Put the screw inside the tube hole. 
-* Put a nut. 
-* Tighten nuts
+* Put a nut.
+* Tighten nuts.
 
 [next assemble the base](Assemble-base)
 
