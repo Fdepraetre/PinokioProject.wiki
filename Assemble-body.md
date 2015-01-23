@@ -3,7 +3,7 @@
 * On the screw where there is no tube put a nut. Screw the nut to the head of the screw.
 * Place the metalic part on the screw.
 * Place the tube on the screw.
-* Put the joint3_circle part on the screw where there is no tube.
+* Put the _joint3_circle_ part on the screw where there is no tube.
 
 ![top joint step 1](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step1.JPG)
 
