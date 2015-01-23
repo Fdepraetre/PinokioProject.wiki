@@ -15,7 +15,7 @@
 7. Wire actuators
 8. [Prepare the board](Prepare-board)
 8. [Finish the lamp](Finish-lamp)
-9. Use the file __example.py__ to discover the project
-    You need to use the USB2DYNAMIXEL module to connect the actuators to your computer
+9. Use the file _example.py_ to discover the project
+    You need to use the _USB2DYNAMIXEL_ module to connect the actuators to your computer
 
 [back to home](Home)
