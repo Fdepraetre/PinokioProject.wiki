@@ -18,7 +18,7 @@
 
 * 1 Dynamixel MX-28 actuator 
 * 6201RS bearings or other ones with 12 mm inner diameter 
-* bolts & nuts: 2x10 mm, 2x30 mm, 4x30, 4x40 mm
+* bolts & nuts: 2x10 mm, 2x30 mm, 4x30 and 4x40 mm
 * Logitech C525 USB webcam
 * hot glue
 * stabilized alimentation, set on 11 V
