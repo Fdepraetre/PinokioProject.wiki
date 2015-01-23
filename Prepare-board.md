@@ -4,7 +4,7 @@
 
 ### resistor calculation
 
-Resistor for the color. ([see here for more details](http://www.electronique-radioamateur.fr/elec/schema/commande-led.php))
+Resistor for the color ([see here for more details](http://www.electronique-radioamateur.fr/elec/schema/commande-led.php))
 
 (input voltage - current drop of the transistor + current drop of the led)/(number of led * current of the led)
 
