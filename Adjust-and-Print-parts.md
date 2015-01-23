@@ -1,7 +1,7 @@
 1. Adjust
   * Adjust the bowl part to match to the outside diameter of your lamp stem
   * Adjust the bowl part to match to the outside diameter of the rolling
-  * Adjust the ax12tobase part to match to the inside diamerer of your lamp stem
+  * Adjust the AX12tobase part to match to the inside diamerer of your lamp stem
   * Verify that the joint part match to your lamp joint (bottom, middle, top)
 2. Print
   * Use a 3D printer to print the parts in the parts folder of the git repository
@@ -17,12 +17,12 @@
 ![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_bowl_v1.bmp)
 
 
-* bowl ax12 support
+* bowl AX12 support
 
 ![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_bowl_ax12_support.bmp)
 
 
-* stem to connect ax12 of bowl to the bottom
+* stem to connect AX12 of bowl to the bottom
 
 ![part](https://raw.github.com/Fdepraetre/PinokioProject/master/img/part_ax12tobase.bmp)
 
