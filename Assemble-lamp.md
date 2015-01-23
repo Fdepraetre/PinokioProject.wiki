@@ -8,8 +8,8 @@
 1. [Head](Assemble-head)
 2. [Body](Assemble-body)
     1. [Top-joint](Assemble-body#1-top-joint)
-    2. [Middle joint](Assemble-body#2-middle-joint)
-    3. [Bottom joint](Assemble-body#3-bottom-joint)
+    2. [Middle-joint](Assemble-body#2-middle-joint)
+    3. [Bottom-joint](Assemble-body#3-bottom-joint)
 3. [Base](Assemble-base)
 
 [Next assemble the head](Assemble-head)
