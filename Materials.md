@@ -18,7 +18,7 @@
 
 * 1 Dynamixel MX-28 actuator 
 * 6201RS bearings or other ones with 12 mm inner diameter 
-* bolts & nuts: 2x10 mm, 2x30 mm, 4x30 and 4x40 mm
+* bolts & nuts: 2 x 10 mm, 2 x 30 mm, 4 x 30 and 4 x 40 mm
 * Logitech C525 USB webcam
 * hot glue
 * stabilized alimentation, set on 11 V
@@ -27,8 +27,8 @@
 * tin
 * 16 [RGB LED](http://www.ebay.com/itm/20-pcs-5mm-4pin-Tri-Color-Diffused-RGB-Common-Anode-Red-Green-Blue-LED-/360665954304?pt=US_Car_Lighting&hash=item53f95db800)
 * 3 [Darlington transistors](http://fr.farnell.com/stmicroelectronics/bd679/transistor-darlington-boitier-to/dp/9946454) (One per color)
-* 47 Ω resistor: 3
-* 3.3 kΩ resistor: 3
+* 3 x 47 Ω resistor
+* 3x 3.3 kΩ resistor
 * Arduino board
 
 
