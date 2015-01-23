@@ -1,7 +1,7 @@
 * 7 mm wrench
 * sonic screw driver
 * drill, ideally a column drill
-* 2 mm drill bit: 2 mm, 4 mm and 12 mm
+* drill bits: 2 mm, 4 mm and 12 mm
 * Dremel with cutting disc
 * protective eyewear
 * file (tool)
