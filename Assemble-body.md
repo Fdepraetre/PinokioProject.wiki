@@ -1,48 +1,48 @@
 ## 1. Top Joint
-* replace all original screw with 4*30mm screw
-* on the screw where there is no tube put a nut. Screw the nut to the head of the screw
-* place the metalic part on the screw
-* place the tube on the screw
-* put the joint3_circle part on the screw where there is no tube
+* Replace all original screw with 4 x 30 mm screw.
+* On the screw where there is no tube put a nut. Screw the nut to the head of the screw.
+* Place the metalic part on the screw.
+* Place the tube on the screw.
+* Put the joint3_circle part on the screw where there is no tube.
 
 ![top joint step 1](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step1.JPG)
 
-* place the other metalic part
+* Place the other metallic parts.
 
 ![top joint step 2](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step2.JPG)
 
-* place nuts in hexagonal holes. Heat them with a lighter if they don't fit correctly
+* Place nuts in hexagonal holes. Heat them with a lighter if they don't fit correctly.
 
 ![top joint step 3](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step3.JPG)
 
-* screw the actuator to the joint3_ax12_imprint part 
+* Screw the actuator to the _joint3_ax12_imprint_ part.
 
 ![top joint step 4](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step4.JPG)
 
-* screw the part with actuator to the joint.
+* Screw the part with actuator to the joint.
 
 ![top joint step 5](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step5.JPG)
 
-* screw the head on the actuator
+* Screw the head on the actuator.
 
 ![top joint step 6](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint3_step6.JPG)
 
 ## 2. Middle Joint
 
-* place one 4x20 and one 4x30 screw on the trapez metalic part. The 4x20 screw goes on the little side of the trapeze.
-* place the tube on the screw, the tube you have drilled goes, on the same side as the little side of the trapeze
+* Place one 4x20 and one 4x30 screw on the trapeze metallic part. The 4x20 screw goes on the little side of the trapeze.
+* Place the tube on the screw, the tube you have drilled goes, on the same side as the little side of the trapeze.
 
 ![middle joint step 1](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step1.JPG)
 
-* place the other trapeze metalic part on the screw
+* Place the other trapeze metalic part on the screw.
 
 ![middle joint step 2](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step2.JPG)
 
-* put nut in the hexagon hole of the joint2_ax12_imprint part. Heat them with a lighter if needed.
+* Put nut in the hexagon hole of the _joint2_ax12_imprint_ part. Heat them with a lighter if needed.
 
 ![middle joint step 3](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step3.JPG)
 
-* screw the moving_arm part to the actuator rudder
+* Screw the _moving_arm_ part to the actuator rudder.
 
 ![actuator with arm](https://raw.github.com/Fdepraetre/PinokioProject/master/img/actuator_arm.JPG)
 
