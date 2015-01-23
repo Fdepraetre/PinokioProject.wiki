@@ -1,4 +1,4 @@
-* Put the _head_ax12_imprint_ part inside the head, the hole on the part must match to the ones you have drilled.
+* Put the _head_AX12_imprint_ part inside the head, the hole on the part must match to the ones you have drilled.
 * Place the actuator on that part.
 * Screw the actuator with 2 x 20 mm screw.
 
