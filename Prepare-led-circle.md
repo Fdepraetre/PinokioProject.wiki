@@ -1,4 +1,4 @@
-* Screw the _circle_led_ parts together. Use 2mm screw.
+* Screw the _circle_led_ parts together with a 2 mm screw.
 
 ![led](https://raw.github.com/Fdepraetre/PinokioProject/master/img/led_1.JPG)
 ![led](https://raw.github.com/Fdepraetre/PinokioProject/master/img/led_2.JPG)
