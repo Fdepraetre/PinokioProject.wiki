@@ -2,11 +2,11 @@ In this section, we focus on different implementation topic. For example, here y
 
 ### Actuator
 * [Actuator Control](Actuator Control)
-* [Trajectory generation](Trajectory generation)
+* [Trajectory generation](Trajectory Generation)
 
 ### Computer Vision
 * [Face Detection](Face Detection)
-* [Face tracking](Face tracking)
+* [Face tracking](Face Tracking)
 
 ### Utils
 * [User interface](User interface)
