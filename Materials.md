@@ -1,4 +1,4 @@
-* [One lamp seynav architect](http://www.leroymerlin.fr/v3/p/produits/lampe-de-bureau-a-poser-noir-archi-e15963)
+* [One lamp Seynav Architect](http://www.leroymerlin.fr/v3/p/produits/lampe-de-bureau-a-poser-noir-archi-e15963)
 
 ![lamp that look like pixar lamp](https://github.com/Fdepraetre/PinokioProject/blob/master/img/lamp_box.JPG?raw=true)
 * 5 Kg load
