@@ -5,7 +5,7 @@
 
 ![square tube](https://raw.github.com/Fdepraetre/PinokioProject/master/img/tube_drilled1.JPG)
 
-* Shorten each square tube of 10cm. _Beware to not cut the hole you just made!_
+* Shorten each square tube of 10cm. _Beware not to cut the hole you just made!_
 * For each tube drill a 4 mm hole 5 mm from the end of the tube, to replace the one you just cut. _Beware that the hole is on the same side as the other one!_
 * Grind the edge of the bottom tube of the bottom part of the arm, grind the bottom side next to the middle joint.
 
