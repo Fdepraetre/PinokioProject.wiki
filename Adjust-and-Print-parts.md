@@ -7,9 +7,9 @@
   * Use a 3D printer to print the parts in the parts folder of the git repository
   * You need to print _moving_arm_ twice
 3. After printing
-  * you should drill the holes, so that be easier to put in the screws
-  * you can drill a little the 2 mm holes with a 3 mm drill, so that the screw head will be hide in the part
-  * heat the AX12tobase part with a ligther and insert it in the lamp stem, use force if needed. The part must take the form of the lamp stem
+  * You should drill the holes, so that be easier to put in the screws
+  * You can drill a little the 2 mm holes with a 3 mm drill, so that the screw head will be hide in the part
+  * Heat the AX12tobase part with a ligther and insert it in the lamp stem, use force if needed. The part must take the form of the lamp stem
 
 ###picture of the parts
 * bowl
