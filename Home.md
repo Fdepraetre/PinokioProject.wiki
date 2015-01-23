@@ -16,7 +16,7 @@ You can find a short [Youtube video about face detection](http://www.youtube.com
 
 ### [Tools list](wiki/Tools)
 
-### [Walkthrough](wiki/Walkthrough)
+### [Instructions](wiki/Instructions)
 
 ### [Implementation](wiki/Implementation)
 
