@@ -4,8 +4,7 @@
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step2.JPG)
 ![drill bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step3.JPG)
 
-* Cut a hole in the side of the bowl to pass cable
-you can put duct tape to prevent cable cut
+* Cut a hole in the side of the bowl to pass cable. You can put duct tape to prevent cable cut
 
 ![cut bowl](https://raw.github.com/Fdepraetre/PinokioProject/master/img/bowl_step5.JPG)
 
