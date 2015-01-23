@@ -4,7 +4,7 @@
 
 ![head step 1](https://raw.github.com/Fdepraetre/PinokioProject/master/img/head_step3.JPG)
 
-* Screw the neck part to the actuator
+* Screw the neck part to the actuator.
 
 ![head step 2](https://raw.github.com/Fdepraetre/PinokioProject/master/img/head_step5.JPG)
 
