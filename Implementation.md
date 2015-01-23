@@ -1,11 +1,11 @@
 In this section, we focus on different implementation topic. For example, here you can discover how we deal with actuators, computer vision, or behaviour. You can find the description with the next link:
 
 ### Actuator
-* [Actuator Control](Actuator Control)
+* [Actuator Control](Actuator control)
 * [Trajectory generation](Trajectory Generation)
 
 ### Computer Vision
-* [Face Detection](Face Detection)
+* [Face detection](Face Detection)
 * [Face tracking](Face Tracking)
 
 ### Utils
