@@ -30,7 +30,7 @@
 ## 2. Middle Joint
 
 * Place one 4x20 and one 4x30 screw on the trapeze metallic part. The 4x20 screw goes on the smaller side of the trapeze.
-* Place the tube on the screw, the tube you have drilled goes, on the same side as the little side of the trapeze.
+* Place the tube on the screw, the tube you have drilled goes, on the same side as the smaller side of the trapeze.
 
 ![middle joint step 1](https://raw.github.com/Fdepraetre/PinokioProject/master/img/joint2_step1.JPG)
 
