@@ -1,6 +1,6 @@
-* solder resistor to the board
-* solder transistor to the board
-* solder connector to the board
+* Solder resistor to the board.
+* Solder transistor to the board.
+* Solder connector to the board.
 
 ### resistor calculation
 
