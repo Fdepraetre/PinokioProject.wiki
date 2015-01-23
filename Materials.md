@@ -17,7 +17,7 @@
 ![AX12](https://github.com/Fdepraetre/PinokioProject/blob/master/img/AX12+USB_2_DynamicCell.JPG?raw=true)
 
 * 1 Dynamixel MX-28 actuator 
-* 6201RS bearings or other ones with 12 mm inner diameter 
+* 6201RS bearings or other ones with 12 mm inside diameter 
 * bolts & nuts: 2 x 10 mm, 2 x 30 mm, 4 x 30 and 4 x 40 mm
 * Logitech C525 USB webcam
 * hot glue
