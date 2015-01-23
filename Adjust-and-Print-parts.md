@@ -1,14 +1,14 @@
 1. Adjust
-  * Adjust the bowl part to match the outside diameter of your lamp stem 
-  * Adjust the bowl part to match the outside diameter of the rolling
-  * Adjust the ax12tobase part to match the inside diamerer of your lamp stem
-  * Verify that the joint part match your lamp joint (bottom, middle, top)
+  * Adjust the bowl part to match to the outside diameter of your lamp stem
+  * Adjust the bowl part to match to the outside diameter of the rolling
+  * Adjust the ax12tobase part to match to the inside diamerer of your lamp stem
+  * Verify that the joint part match to your lamp joint (bottom, middle, top)
 2. Print
   * Use a 3D printer to print the parts in the parts folder of the git repository
-  * You need to print moving_arm twice
+  * You need to print _moving_arm_ twice
 3. After printing
-  * you should drill the holes, so that be easier to put screw in them.
-  * you can drill a little the 2mm holes with a 3mm drill, so that the screw head will be hide in the part
+  * you should drill the holes, so that be easier to put in the screws
+  * you can drill a little the 2 mm holes with a 3 mm drill, so that the screw head will be hide in the part
   * heat the AX12tobase part with a ligther and insert it in the lamp stem, use force if needed. The part must take the form of the lamp stem
 
 ###picture of the parts
