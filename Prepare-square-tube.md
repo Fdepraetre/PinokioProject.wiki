@@ -1,7 +1,7 @@
-* Drill a 4 mm hole on the bottom tube of the upper part of the arm (the tube with plastic part to fix the spring). The hole have to be at 3,5cm from the end of the tube.
+* Drill a 4 mm hole on the bottom tube of the upper part of the arm (the tube with plastic part to fix the spring). The hole have to be at 3.5 cm from the end of the tube
 
 ![square tube](https://raw.github.com/Fdepraetre/PinokioProject/master/img/tube_drilled2.JPG)
-* Drill another 4 mm hole on the upper tube of the bottom part of the arm. The hole have to be at 3,5cm from the end of the tube.
+* Drill another 4 mm hole on the upper tube of the bottom part of the arm. The hole have to be at 3,5cm from the end of the tube
 
 ![square tube](https://raw.github.com/Fdepraetre/PinokioProject/master/img/tube_drilled1.JPG)
 
