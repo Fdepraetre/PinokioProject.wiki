@@ -20,4 +20,4 @@ You can find a short [YouTube video about face detection](http://www.youtube.com
 ### [Implementation](wiki/Implementation)
 ### [Improvement](wiki/Improvement)
 ### [About us](wiki/About-us)
-### [Lesson learned  for the first team](wiki/Lesson-learned)
+### [Lesson learned](wiki/Lesson-learned)
