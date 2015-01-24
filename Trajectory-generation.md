@@ -13,14 +13,14 @@ When you have set the end point, you just need to call the _update_ method
     * Dimension of elements
 
 
-* __set__
+* set
   * Compute the different parameters for the trajectory
   * Parameters : 
     * Init point ( with dimension signified in initialisation)
     * End point ( with dimension signified in initialisation)
   * Return : no return
 
-* __update__
+* update
   * Parameters : No parameters
   * Return     : Boolean ( True if movement is ended)
 
