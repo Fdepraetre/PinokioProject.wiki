@@ -1,4 +1,4 @@
-# Pinokio Project
+# Pinokio Project wiki
 
 Welcome to the Pinokio Project wiki!
 
