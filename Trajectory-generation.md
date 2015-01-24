@@ -1,8 +1,8 @@
-For the trajectory generation we have implemented a bang-bang law on acceleration.
+The trajectory is controlled with a bang-bang control on acceleration.
 
 To use the trajectory controller , you need to create the controller.
 
-And after you need to set your aim with the method **set**
+And after you need to set your aim with the method _set_
 
 When you have set the end point, you just need to call the *update** method
 
