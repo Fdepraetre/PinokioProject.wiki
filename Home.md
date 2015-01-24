@@ -2,7 +2,7 @@ Welcome to the PinokioProject wiki!
 
 ![pinokio](https://raw.github.com/Fdepraetre/PinokioProject/master/img/pinokio.JPG)
 
-# About the project
+## About the project
 
 This project is about making the pixar lamp real. We took our inspiration from [the pinikio project](http://adambendrordesign.wordpress.com/category/mddn-251/). We have chosen to document our realisation and open code and parts we created, so that be easy for someone else to do the lamp.
 
@@ -14,20 +14,17 @@ A [3D printer](http://store.makerbot.com/replicator2x) has been used to print pa
 
 You can find a short [Youtube video about face detection](http://www.youtube.com/watch?v=g_ZOmscoo0c&feature=youtu.be).
 
-# Mounting the lamp
+## Mounting the lamp
 
 ### [Shopping list](wiki/Materials)
-
 ### [Tools list](wiki/Tools)
-
 ### [Walkthrough](wiki/Walkthrough)
-
 ### [Implementation](wiki/Implementation)
-
 ### [Lesson learned](wiki/Lesson-learned)
-
 ### [Improvement](wiki/Improvement)
 
-# Experiences with the lamp
+## Experiences with the lamp
+
+## Extra
 
 ### [About us](wiki/About-us)
