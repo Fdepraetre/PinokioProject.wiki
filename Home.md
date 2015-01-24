@@ -1,4 +1,6 @@
-Welcome to the PinokioProject wiki!
+### Pinokio Project
+
+Welcome to the Pinokio project wiki!
 
 ![pinokio](https://raw.github.com/Fdepraetre/PinokioProject/master/img/pinokio.JPG)
 
