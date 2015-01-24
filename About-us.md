@@ -1,4 +1,4 @@
-# 1st team
+### 1st team
 
 When we started this project we were three engineering student in third year at ENSEIRB-Matmeca (France). We come from different speciality. 
 
@@ -6,7 +6,7 @@ When we started this project we were three engineering student in third year at 
 - Thibault Lambert (Daepso) studied Informatics
 - Romain Sagean (Scauglog) studied Cognitics
 
-# 2nd team
+### 2nd team
 
 To continue the project, a new team was constitued.
 We are:
