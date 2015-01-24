@@ -24,12 +24,12 @@ You can find a short [YouTube video about face detection](http://www.youtube.com
 ### [Tools list](wiki/Tools)
 ### [Walkthrough](wiki/Walkthrough)
 ### [Implementation](wiki/Implementation)
-### [Lesson learned](wiki/Lesson-learned)
 ### [Improvement](wiki/Improvement)
 
 ## Experiences with the lamp
 
-### [The Turing test](wiki/Turing)
+### [Controlling a lamp with another one](wiki/Turing)
+### [](wiki/)
 
 ## Extra
 
