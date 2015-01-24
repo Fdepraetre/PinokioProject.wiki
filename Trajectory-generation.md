@@ -4,9 +4,9 @@ To use the trajectory controller , you need to create the controller.
 
 And after you need to set your aim with the method _set_
 
-When you have set the end point, you just need to call the *update** method
+When you have set the end point, you just need to call the _update_ method
 
-* _ \_\_init\_\_ _
+* \_\_init\_\_
   * Parameters : 
     * Speed max
     * Acceleration max
