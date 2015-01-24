@@ -30,3 +30,4 @@ You can find a short [Youtube video about face detection](http://www.youtube.com
 ## Extra
 
 ### [About us](wiki/About-us)
+### [Lesson learned (1st team)](wiki/Lesson-learned)
