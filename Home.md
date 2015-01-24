@@ -1,6 +1,6 @@
 # Pinokio Project
 
-Welcome to the Pinokio project wiki!
+Welcome to the Pinokio Project wiki!
 
 ![pinokio](https://raw.github.com/Fdepraetre/PinokioProject/master/img/pinokio.JPG)
 
