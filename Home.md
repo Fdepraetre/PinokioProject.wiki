@@ -12,6 +12,8 @@ A [3D printer](http://store.makerbot.com/replicator2x) has been used to print pa
 
 You can find a short [Youtube video about face detection](http://www.youtube.com/watch?v=g_ZOmscoo0c&feature=youtu.be).
 
+# Construction de la lampe
+
 ### [Shopping list](wiki/Materials)
 
 ### [Tools list](wiki/Tools)
@@ -23,5 +25,7 @@ You can find a short [Youtube video about face detection](http://www.youtube.com
 ### [Lesson learned](wiki/Lesson-learned)
 
 ### [Improvement](wiki/Improvement)
+
+# Études
 
 ### [About us](wiki/About-us)
