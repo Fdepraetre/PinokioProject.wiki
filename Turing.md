@@ -4,3 +4,5 @@ In the 50s, to discuss the ability of a machine to think or adopt some human beh
 
 So we tried to provide a human behavior to our lamp; it is the second part of the Pinokio Project.
 For this purpose, a second lamp was built and connected to the first one in order to remote control it manually.
+
+[back to home](Home)
