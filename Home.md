@@ -14,7 +14,7 @@ The project took place at ENSEIRB-MATMECA engineering school during the month of
 
 A [3D printer](http://store.makerbot.com/replicator2x) has been used to print parts which hold the actuators on the lamp. The implementation was realized in python to make it cross-platform and easily comprehensible.
 
-You can find a short [Youtube video about face detection](http://www.youtube.com/watch?v=g_ZOmscoo0c&feature=youtu.be).
+You can find a short [YouTube video about face detection](http://www.youtube.com/watch?v=g_ZOmscoo0c&feature=youtu.be).
 
 ## Mounting the lamp
 
