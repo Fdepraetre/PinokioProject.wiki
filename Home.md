@@ -34,4 +34,5 @@ You can find a short [YouTube video about face detection](http://www.youtube.com
 ## Extra
 
 ### [About us](wiki/About-us)
-### [Lesson learned  for 1st team](wiki/Lesson-learned)
+### [Lesson learned  for the first team](wiki/Lesson-learned)
+### [Conclusions of the second team](wiki/2ndTeamConclusions)
