@@ -6,7 +6,7 @@ And after you need to set your aim with the method _set_
 
 When you have set the end point, you just need to call the *update** method
 
-* \_\_init\_\_
+* _\_\_init\_\__
   * Parameters : 
     * Speed max
     * Acceleration max
