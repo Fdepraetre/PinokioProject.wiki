@@ -27,6 +27,8 @@ You can find a short [Youtube video about face detection](http://www.youtube.com
 
 ## Experiences with the lamp
 
+### [The Turing test](wiki/Turing)
+
 ## Extra
 
 ### [About us](wiki/About-us)
