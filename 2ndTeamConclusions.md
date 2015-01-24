@@ -1,6 +1,6 @@
-# Difficulties encountered
+## Difficulties encountered
 
 
 
-# Results
+## Results
 
